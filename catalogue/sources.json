@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "type": "yearly_collections",
+      "url": "https://raw.githubusercontent.com/khdosky/rijiyar-lemo/main/data/collections.json",
+      "sheikhKey": "RLemo",
+      "sheikh": "Prof. Muhammad Sani Umar R. Lemo",
+      "logo": "logo/RLemo.png"
+    }
+  ]
+}
